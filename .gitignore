@@ -89,3 +89,14 @@ output.txt
 GameData/
 UserData/
 .mkwii-builder/
+
+
+# Agent-local caches, temporary files, and secrets
+/.cache/
+/cache/
+/temp/
+*.tmp
+*.temp
+*.bak
+.env*
+!.env.example
